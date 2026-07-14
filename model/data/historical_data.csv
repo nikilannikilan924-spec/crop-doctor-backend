@@ -1,0 +1,37 @@
+region,lat,lng,crop,temp_min,temp_max,humidity_min,humidity_max,rainfall_min,rainfall_max,soil_type,disease,risk_condition_temp_min,risk_condition_temp_max,risk_condition_humidity_min,risk_condition_humidity_max,yield_kg_per_acre
+Namakkal,11.22,78.17,Onion,25,35,60,85,500,800,Loamy,Purple Blotch,28,35,70,90,12000
+Namakkal,11.22,78.17,Tomato,22,34,55,80,600,900,Loamy,Early Blight,25,32,75,90,15000
+Namakkal,11.22,78.17,Chilli,24,36,50,75,400,700,Loamy,Leaf Curl,28,36,60,80,8000
+Namakkal,11.22,78.17,Cotton,22,38,40,70,500,1000,Black,Root Rot,30,38,70,85,6000
+Namakkal,11.22,78.17,Groundnut,24,34,50,75,400,700,Sandy,Rust,26,34,70,90,4000
+Erode,11.34,77.72,Turmeric,22,33,65,85,700,1000,Loamy,Rhizome Rot,25,33,75,90,10000
+Erode,11.34,77.72,Coconut,25,36,60,85,800,1500,Sandy,Leaf Wilt,28,36,70,85,15000
+Erode,11.34,77.72,Sugarcane,22,35,55,80,700,1200,Clay,Red Rot,25,35,75,90,40000
+Erode,11.34,77.72,Banana,24,34,65,85,800,1200,Loamy,Panama Wilt,26,34,75,90,25000
+Salem,11.66,78.14,Mango,24,37,50,75,400,800,Red,Powdery Mildew,26,36,60,80,10000
+Salem,11.66,78.14,Cassava,22,34,55,80,600,1000,Loamy,Mosaic Virus,24,33,70,85,12000
+Salem,11.66,78.14,Maize,20,36,40,70,500,900,Black,Stem Borer,26,35,65,85,8000
+Salem,11.66,78.14,Paddy,22,34,65,90,800,1500,Clay,Blast Disease,25,33,80,95,6000
+Coimbatore,11.02,76.96,Coconut,25,36,60,85,600,1000,Sandy,Leaf Wilt,28,36,70,85,16000
+Coimbatore,11.02,76.96,Banana,24,34,65,85,700,1100,Loamy,Panama Wilt,26,34,75,90,26000
+Coimbatore,11.02,76.96,Coffee,18,28,70,90,1000,2000,Red,Leaf Rust,20,28,80,95,5000
+Coimbatore,11.02,76.96,Tea,15,25,75,95,1200,2500,Acidic,Blister Blight,18,26,85,98,4000
+Dindigul,10.36,77.98,Grapes,22,34,50,75,400,700,Loamy,Downy Mildew,24,33,70,85,12000
+Dindigul,10.36,77.98,Guava,24,36,55,80,500,800,Sandy,Fruit Fly,26,35,65,80,15000
+Dindigul,10.36,77.98,Pomegranate,22,36,40,65,300,600,Loamy,Bacterial Blight,28,36,60,75,8000
+Thanjavur,10.79,79.14,Paddy,22,34,65,90,800,1500,Clay,Blast Disease,25,33,80,95,6500
+Thanjavur,10.79,79.14,Sugarcane,22,35,55,80,700,1200,Clay,Red Rot,25,35,75,90,42000
+Thanjavur,10.79,79.14,Groundnut,24,34,50,75,400,700,Sandy,Rust,26,34,70,90,4500
+Madurai,9.93,78.12,Cotton,22,38,40,70,400,800,Black,Root Rot,30,38,70,85,5500
+Madurai,9.93,78.12,Chilli,24,36,50,75,350,650,Loamy,Leaf Curl,28,36,60,80,7500
+Madurai,9.93,78.12,Onion,25,35,60,85,400,700,Loamy,Purple Blotch,28,35,70,90,11000
+Tirunelveli,8.73,77.70,Coconut,25,36,60,85,600,1000,Sandy,Leaf Wilt,28,36,70,85,14000
+Tirunelveli,8.73,77.70,Paddy,22,34,65,90,700,1200,Clay,Blast Disease,25,33,80,95,5800
+Tirunelveli,8.73,77.70,Banana,24,34,65,85,700,1100,Loamy,Panama Wilt,26,34,75,90,24000
+Hosur,12.72,77.82,Tomato,20,32,55,80,500,800,Loamy,Early Blight,25,32,75,90,16000
+Hosur,12.72,77.82,Cabbage,18,28,60,85,600,900,Loamy,Black Rot,22,30,75,90,20000
+Hosur,12.72,77.82,Cauliflower,18,28,60,85,600,900,Loamy,Downy Mildew,20,28,75,90,18000
+Hosur,12.72,77.82,Carrot,16,26,55,80,500,800,Sandy,Leaf Blight,20,28,70,85,15000
+Krishnagiri,12.52,78.21,Mango,24,37,50,75,400,800,Red,Powdery Mildew,26,36,60,80,11000
+Krishnagiri,12.52,78.21,Groundnut,24,34,50,75,400,700,Sandy,Rust,26,34,70,90,4200
+Krishnagiri,12.52,78.21,Tomato,20,32,55,80,500,800,Loamy,Early Blight,25,32,75,90,15500
